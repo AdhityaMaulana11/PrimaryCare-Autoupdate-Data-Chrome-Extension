@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Primary Care Automate Update Data",
+  "version": "3.0",
+  "description": "Automation extension for updating structured form data in internal web systems",
+  "permissions": ["activeTab", "scripting"],
+  "content_scripts": [
+    {
+      "matches": ["https://example.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
